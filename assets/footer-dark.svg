@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="118" viewBox="0 0 960 118" fill="none" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="fbg-dark" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="50%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <clipPath id="fclip-dark">
+      <rect width="960" height="118" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fclip-dark)">
+    <rect width="960" height="118" fill="#05070e"/>
+    <path fill="url(#fbg-dark)" fill-opacity="0.42">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,46 Q240,8 480,46 T960,46 L960,118 L0,118 Z;M0,34 Q240,70 480,34 T960,34 L960,118 L0,118 Z;M0,46 Q240,8 480,46 T960,46 L960,118 L0,118 Z"/>
+    </path>
+    <path fill="url(#fbg-dark)" fill-opacity="0.28">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M0,62 Q240,26 480,62 T960,62 L960,118 L0,118 Z;M0,48 Q240,86 480,48 T960,48 L960,118 L0,118 Z;M0,62 Q240,26 480,62 T960,62 L960,118 L0,118 Z"/>
+    </path>
+    <text x="480" y="76" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="0.4">// Build. Secure. Render in 3D. Repeat.</text>
+    <text x="480" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#cbd5e1">Satya Santosh  &#183;  satya152-hash  &#183;  RGM College, JNTUA</text>
+    <rect x="0.75" y="0.75" width="958.5" height="116.5" rx="15.5" stroke="#26314a" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" fill="none" role="img" aria-label="Satya Santosh - 3D WebGL, Cyber Security, Python &amp; AI">
+  <defs>
+    <linearGradient id="hbg-light" x1="0" y1="0" x2="960" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="52%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <radialGradient id="hglow1-light" cx="78%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hglow2-light" cx="22%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="htitle-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="56%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="hbar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="scan-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floorfade-light" x1="0" y1="152" x2="0" y2="274" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f1f5f9" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#f1f5f9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0.6"/>
+    </linearGradient>
+    <clipPath id="hclip-light">
+      <rect width="960" height="316" rx="20"/>
+    </clipPath>
+    <clipPath id="floorclip-light">
+      <rect x="0" y="152" width="960" height="120"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hclip-light)">
+    <rect width="960" height="316" fill="url(#hbg-light)"/>
+    <rect width="960" height="316" fill="url(#hglow1-light)"/>
+    <rect width="960" height="316" fill="url(#hglow2-light)"/>
+
+    <g clip-path="url(#floorclip-light)">
+      <line x1="660" y1="152" x2="-120" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="-24" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="72" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="168" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="264" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="360" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="456" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="552" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="648" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="744" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="840" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="936" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="1032" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/><line x1="660" y1="152" x2="1128" y2="272" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.9"/>
+      <line x1="0" y1="164" x2="960" y2="164" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.8"/><line x1="0" y1="179" x2="960" y2="179" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.8"/><line x1="0" y1="198" x2="960" y2="198" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.8"/><line x1="0" y1="222" x2="960" y2="222" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.8"/><line x1="0" y1="250" x2="960" y2="250" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="0.8"/>
+      <rect x="0" y="152" width="960" height="120" fill="url(#floorfade-light)"/>
+    </g>
+
+    <line x1="0" y1="152" x2="960" y2="152" stroke="url(#hbar-light)" stroke-opacity="0.22" stroke-width="1"/>
+
+    <rect x="-240" y="42" width="240" height="1.5" fill="url(#scan-light)">
+      <animate attributeName="x" from="-240" to="1120" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="0" y="0" width="960" height="42" fill="#ffffff" fill-opacity="0.78"/>
+    <line x1="0" y1="42" x2="960" y2="42" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="0" y="0" width="960" height="3" fill="url(#hbar-light)"/>
+
+    <circle cx="28" cy="21" r="4.5" fill="#e11d48"/>
+    <circle cx="44" cy="21" r="4.5" fill="#d97706"/>
+    <circle cx="60" cy="21" r="4.5" fill="#059669"/>
+    <text x="84" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#334155">satya@rgmcet:~$  ./render_profile.sh --3d --sec</text>
+
+    <g transform="translate(768, 10)">
+      <rect width="166" height="22" rx="11" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="14" cy="11" r="3.5" fill="#059669">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="26" y="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#059669" letter-spacing="0.6">SYSTEM ONLINE</text>
+    </g>
+
+    <g transform="translate(46, 76)">
+      <rect x="0" y="0" width="234" height="24" rx="12" fill="#f1f5f9" stroke="#6d28d9" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="14" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#5b21b6" letter-spacing="1.2">PORTFOLIO  //  SATYA152-HASH</text>
+      <text x="0" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-1.6" fill="url(#htitle-light)">SATYA SANTOSH</text>
+      <text x="2" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0284c7">3D WebGL Builder  &#183;  CSE (Cyber Security)  &#183;  Python &amp; AI</text>
+      <text x="2" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Sketching ideas into interactive 3D storefronts, full-stack Django apps, and secure tools.</text>
+      <rect x="2" y="168" width="120" height="3" rx="1.5" fill="url(#hbar-light)"/>
+    </g>
+
+    <g transform="translate(780, 158)">
+      <circle cx="0" cy="0" r="88" fill="none" stroke="#6d28d9" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 8">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <g transform="rotate(-24)">
+        <ellipse cx="0" cy="0" rx="108" ry="36" stroke="#0284c7" stroke-opacity="0.5" stroke-width="1.3" fill="none"/>
+        <circle cx="0" cy="0" r="4" fill="#0284c7">
+          <animateMotion dur="7s" repeatCount="indefinite" path="M 108 0 A 108 36 0 1 0 -108 0 A 108 36 0 1 0 108 0"/>
+        </circle>
+      </g>
+      <g transform="rotate(28)">
+        <ellipse cx="0" cy="0" rx="94" ry="28" stroke="#6d28d9" stroke-opacity="0.55" stroke-width="1.2" fill="none"/>
+        <circle cx="0" cy="0" r="3.5" fill="#5b21b6">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M -94 0 A 94 28 0 1 0 94 0 A 94 28 0 1 0 -94 0"/>
+        </circle>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,-5;0,5;0,-5" dur="4.6s" repeatCount="indefinite"/>
+        <polygon points="0,-56 48,-28 48,28 0,56 -48,28 -48,-28" fill="#6d28d9" fill-opacity="0.08" stroke="url(#hbar-light)" stroke-width="2"/>
+        <line x1="0" y1="0" x2="0" y2="-56" stroke="#0284c7" stroke-opacity="0.8" stroke-width="1.3"/>
+        <line x1="0" y1="0" x2="48" y2="28" stroke="#0284c7" stroke-opacity="0.8" stroke-width="1.3"/>
+        <line x1="0" y1="0" x2="-48" y2="28" stroke="#0284c7" stroke-opacity="0.8" stroke-width="1.3"/>
+        <line x1="0" y1="0" x2="0" y2="56" stroke="#5b21b6" stroke-opacity="0.35" stroke-dasharray="3 3" stroke-width="1"/>
+        <line x1="0" y1="0" x2="48" y2="-28" stroke="#5b21b6" stroke-opacity="0.35" stroke-dasharray="3 3" stroke-width="1"/>
+        <line x1="0" y1="0" x2="-48" y2="-28" stroke="#5b21b6" stroke-opacity="0.35" stroke-dasharray="3 3" stroke-width="1"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+          <polygon points="0,-20 20,0 0,20 -20,0" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+        </g>
+        <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="800" fill="#0f172a">SS</text>
+      </g>
+    </g>
+
+    <rect x="0" y="272" width="960" height="44" fill="#ffffff" fill-opacity="0.88"/>
+    <line x1="0" y1="272" x2="960" y2="272" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="46" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">NODE: <tspan fill="#334155" font-weight="700">RGM COLLEGE &#183; JNTUA</tspan></text>
+    <text x="330" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">TRACK: <tspan fill="#5b21b6" font-weight="700">CSE (CYBER SECURITY)</tspan></text>
+    <text x="612" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">ENGINE: <tspan fill="#0284c7" font-weight="700">THREE.JS &#183; REACT 19 &#183; DJANGO</tspan></text>
+
+    <path d="M 10 28 L 10 10 L 28 10" stroke="#0284c7" stroke-opacity="0.7" stroke-width="2" fill="none"/>
+    <path d="M 932 10 L 950 10 L 950 28" stroke="#6d28d9" stroke-opacity="0.7" stroke-width="2" fill="none"/>
+    <path d="M 10 288 L 10 306 L 28 306" stroke="#6d28d9" stroke-opacity="0.7" stroke-width="2" fill="none"/>
+    <path d="M 932 306 L 950 306 L 950 288" stroke="#0284c7" stroke-opacity="0.7" stroke-width="2" fill="none"/>
+    <rect x="0.75" y="0.75" width="958.5" height="314.5" rx="19.5" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+</svg>

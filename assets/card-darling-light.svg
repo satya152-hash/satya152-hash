@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="202" viewBox="0 0 468 202" fill="none" role="img" aria-label="darling-fashions-3d">
+  <defs>
+    <linearGradient id="cbg-darling-light" x1="0" y1="0" x2="468" y2="202" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <radialGradient id="cglow-darling-light" cx="88%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cclip-darling-light">
+      <rect width="468" height="202" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cclip-darling-light)">
+    <rect width="468" height="202" fill="url(#cbg-darling-light)"/>
+    <rect width="468" height="202" fill="url(#cglow-darling-light)"/>
+    <rect x="0" y="0" width="468" height="3.5" fill="#0284c7"/>
+    <g transform="translate(362, 18)"><rect x="4" y="4" width="82" height="72" rx="12" fill="#f8fafc" fill-opacity="0.72" stroke="#cbd5e1" stroke-width="1"/><polygon points="45,10 18,70 72,70" fill="#0284c7" fill-opacity="0.16"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/></polygon><path d="M 14 22 Q 45 14 76 22" stroke="#334155" stroke-width="1.5" fill="none"/><path d="M 45 20 C 45 16 49 16 49 20 C 49 24 45 24 45 29" stroke="#0284c7" stroke-width="1.6" fill="none"/><path d="M 45 29 L 25 46 L 65 46 Z" stroke="#5b21b6" stroke-width="1.7" fill="#6d28d9" fill-opacity="0.18"/><rect x="28" y="46" width="34" height="20" rx="3" stroke="#0284c7" stroke-opacity="0.7" stroke-width="1.3" fill="#0284c7" fill-opacity="0.10"/></g>
+    <rect x="22" y="20" width="118" height="21" rx="10.5" fill="#0284c7" fill-opacity="0.16" stroke="#0284c7" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="81" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0284c7" letter-spacing="0.5">MIT &#183; CI PASS</text>
+    <text x="22" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#0f172a">darling-fashions-3d</text>
+    <text x="22" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.6" fill="#334155">3D menswear atelier storefront with hanging garment rail,</text>
+    <text x="22" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12.6" fill="#334155">volumetric GLSL spotlight, Image-to-3D &amp; Host Studio.</text>
+    <line x1="22" y1="146" x2="446" y2="146" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="22" y="160" width="72" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="58" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#334155">React 19</text><rect x="102" y="160" width="72" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="138" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#334155">Three.js</text><rect x="182" y="160" width="93" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="228.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#334155">Tailwind v4</text><rect x="283" y="160" width="59" height="22" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="312.5" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#334155">Vite 6</text>
+    <text x="444" y="175" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#0284c7">&#8599;</text>
+    <rect x="0.75" y="0.75" width="466.5" height="200.5" rx="13.5" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+</svg>
