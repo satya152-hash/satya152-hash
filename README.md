@@ -13,6 +13,9 @@
   <a href="https://bitforbite.onrender.com">
     <img src="https://img.shields.io/badge/LIVE_APP-BITFORBITE-0b1120?style=for-the-badge&logo=render&logoColor=34d399&labelColor=0b1120&color=0f766e" alt="BitForBite Live" />
   </a>
+  <a href="https://github.com/satya152-hash/RaBoard">
+    <img src="https://img.shields.io/badge/ANDROID_APP-RABOARD-0b1120?style=for-the-badge&logo=android&logoColor=a8c7fa&labelColor=0b1120&color=1e3a5f" alt="RaBoard Android Keyboard" />
+  </a>
   <a href="https://github.com/satya152-hash?tab=repositories">
     <img src="https://img.shields.io/badge/REPOS-EXPLORE_CODE-0b1120?style=for-the-badge&logo=git&logoColor=a78bfa&labelColor=0b1120&color=312e81" alt="Repositories" />
   </a>
@@ -45,15 +48,15 @@
     <td width="50%" valign="middle">
       <h3>Hey, I'm Satya Santosh &#9889;</h3>
       <p>
-        I'm a <strong>B.Tech CSE (Cyber Security)</strong> student at <strong>RGM College (JNTUA)</strong> in India, crafting interactive <strong>3D web experiences</strong>, <strong>full-stack Django apps</strong>, and practical <strong>Python utilities</strong> with a security-first mindset.
+        I'm a <strong>B.Tech CSE (Cyber Security)</strong> student at <strong>RGM College (JNTUA)</strong> in India, crafting interactive <strong>3D web experiences</strong>, <strong>Android apps</strong>, <strong>full-stack Django apps</strong>, and practical <strong>Python utilities</strong> with a security-first mindset.
       </p>
       <p>
-        I love pushing the browser beyond flat pages — from volumetric GLSL garment spotlights and hand-drawn 3D sketchbook worlds to clean, reliable backend systems.
+        I love pushing the browser beyond flat pages — from volumetric GLSL garment spotlights and hand-drawn 3D sketchbook worlds to offline-first mobile tools and reliable backend systems.
       </p>
       <p>
         <code>[+]</code> <strong>Core Track:</strong> Cyber Security &amp; Software Engineering<br />
         <code>[+]</code> <strong>3D Craft:</strong> React 19 &#183; Three.js &#183; React Three Fiber &#183; GSAP<br />
-        <code>[+]</code> <strong>Live Build:</strong> <a href="https://bitforbite.onrender.com">BitForBite</a> coding platform<br />
+        <code>[+]</code> <strong>Live Builds:</strong> <a href="https://bitforbite.onrender.com">BitForBite</a> &#183; <a href="https://github.com/satya152-hash/RaBoard">RaBoard</a> Android keyboard<br />
         <code>[+]</code> <strong>Next Up:</strong> Applied AI, Android &amp; offline-first workflows
       </p>
     </td>
@@ -79,6 +82,12 @@
 ![Tailwind CSS v4](https://img.shields.io/badge/TAILWIND_V4-0b1120?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
 ![Sass](https://img.shields.io/badge/SASS-0b1120?style=for-the-badge&logo=sass&logoColor=f472b6)
 ![Vite](https://img.shields.io/badge/VITE-0b1120?style=for-the-badge&logo=vite&logoColor=a78bfa)
+
+#### &#128241; Android &amp; Mobile
+![Kotlin](https://img.shields.io/badge/KOTLIN-0b1120?style=for-the-badge&logo=kotlin&logoColor=a78bfa)
+![Jetpack Compose](https://img.shields.io/badge/JETPACK_COMPOSE-0b1120?style=for-the-badge&logo=jetpackcompose&logoColor=34d399)
+![Android](https://img.shields.io/badge/ANDROID_IME-0b1120?style=for-the-badge&logo=android&logoColor=a8c7fa)
+![Gradle](https://img.shields.io/badge/GRADLE-0b1120?style=for-the-badge&logo=gradle&logoColor=22d3ee)
 
 #### &#9881;&#65039; Backend &amp; Core Languages
 ![Python](https://img.shields.io/badge/PYTHON_3-0b1120?style=for-the-badge&logo=python&logoColor=fbbf24)
@@ -157,9 +166,9 @@
 | Live &amp; On the Workbench | Category | Status |
 | :--- | :--- | :---: |
 | **[BitForBite](https://bitforbite.onrender.com)** | Coding Platform | `LIVE` |
+| **[RaBoard](https://github.com/satya152-hash/RaBoard)** | Material You Android keyboard with one-button EN→Roman Telugu | `LIVE` |
 | **Eren AI** | Android AI voice assistant concept | `EXPLORING` |
 | **SmartBuyer** | Multi-platform product discovery &amp; comparison | `EXPLORING` |
-| **RaBoard** | Roman Telugu Android keyboard | `EXPLORING` |
 | **Loci AI** | Applied AI project | `EXPLORING` |
 
 </div>
